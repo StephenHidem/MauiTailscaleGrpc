@@ -14,7 +14,7 @@ I was looking at various homelab setups and VPNs and came across Tailscale. Tail
 
 I set up Tailscale on my home computer and my phone, and I was able to connect to my home network, aka tailnet. This allowed me to connect to the gRPC server running on my home computer from my phone, and I could interact with the ANT+ sensors I was simulating.
 
-Then the bane of any developer's existence struck - <b>scope creep</b>. What I wanted to do was expose a service on my tailnet that clients could connect to. This would allow me to define the server as a Tailscale service, and I could connect to it from my phone without the client specifying the machine the server was running on. This would allow me to run the server on any machine in my tailnet, and the client would still be able to connect to it.
+Then the bane of any developer's existence struck - **scope creep**. What I wanted to do was expose a service on my tailnet that clients could connect to. This would allow me to define the server as a Tailscale service, and I could connect to it from my phone without the client specifying the machine the server was running on. This would allow me to run the server on any machine in my tailnet, and the client would still be able to connect to it.
 
 Secondly, I wanted a logging dashboard to monitor the client/server interactions. My libraries and the application use structured logging, so Serilog with Seq was the obvious choice. I wanted to run Seq in a docker container, and I wanted to expose it as a Tailscale service as well.
 

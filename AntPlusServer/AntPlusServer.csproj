@@ -19,7 +19,8 @@
     <PackageReference Include="Serilog.Settings.Configuration" Version="11.0.1" />
     <PackageReference Include="Serilog.Sinks.Debug" Version="3.0.1" />
     <PackageReference Include="Serilog.Sinks.Seq" Version="9.2.0" />
-    <PackageReference Include="SmallEarthTech.AntUsbStick" Version="4.1.11" />
+    <PackageReference Include="SmallEarthTech.AntUsbStick" Version="4.1.12" />
+    <PackageReference Include="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
